@@ -1,0 +1,180 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fdfdfd;
+color: #111;
+}
+
+/* Header e nav */
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 40px;
+background-color: #f2f2f2;
+}
+
+header .logo {
+height: 50px;
+}
+
+nav a {
+margin-left: 20px;
+text-decoration: none;
+color: #333;
+font-weight: bold;
+}
+
+/* Hero con sfondo */
+.hero {
+text-align: center;
+padding: 80px 20px;
+background-image: url("img/sfondo.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+color: white;
+}
+
+.hero h1, .hero p {
+background-color: transparent; /* niente sfondo */
+display: block; /* testo su linee separate */
+padding: 0; /* niente padding extra */
+color: white; /* testo bianco */
+text-shadow: 1px 1px 3px rgba(0,0,0,0.7); /* per farlo leggibile sullo sfondo */
+}
+
+/* Prodotti */
+.products {
+padding: 40px 20px;
+text-align: center;
+}
+
+.product-card {
+display: inline-block;
+width: 220px;
+margin: 15px;
+padding: 15px;
+border: 1px solid #ddd;
+border-radius: 10px;
+background-color: #fff;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+vertical-align: top;
+}
+
+.product-card img {
+width: 100%;
+height: auto;
+border-radius: 8px;
+margin-bottom: 10px;
+}
+
+.product-card h3 {
+margin: 10px 0 5px;
+font-size: 1.2em;
+}
+
+.product-card p {
+font-size: 0.95em;
+color: #555;
+}
+
+/* Contatti */
+.contact {
+text-align: center;
+padding: 50px 20px;
+font-size: 1.1em;
+}
+
+/* Dettagli prodotto */
+.product-detail {
+text-align: center;
+padding: 40px 20px;
+}
+
+.product-detail img {
+width: 300px;
+height: auto;
+margin-bottom: 20px;
+}
+
+.product-detail p {
+max-width: 700px;
+margin: 10px auto;
+font-size: 1em;
+color: #333;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background-color: #f2f2f2;
+}
+
+
+.products-scroll {
+padding: 40px 20px;
+overflow: hidden;
+position: relative;
+}
+
+.scroll-container {
+display: flex;
+width: max-content;
+animation: scroll-left 30s linear infinite;
+}
+
+@keyframes scroll-left {
+0% { transform: translateX(0); }
+100% { transform: translateX(-50%); } /* sposta metà container e riparte */
+}
+
+/* Mantieni il resto del CSS dei product-card uguale */
+
+
+
+.products-scroll {
+padding: 40px 0;
+overflow: hidden;
+}
+
+.scroll-wrapper {
+width: 100%;
+overflow: hidden;
+}
+
+.scroll-track {
+display: flex;
+width: max-content;
+animation: infinite-scroll 40s linear infinite;
+}
+
+@keyframes infinite-scroll {
+0% {
+transform: translateX(0);
+}
+100% {
+transform: translateX(-50%);
+}
+}
+
+/* card */
+.product-card {
+min-width: 200px;
+margin: 0 15px;
+background: white;
+border-radius: 10px;
+padding: 15px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-link {
+text-decoration: none;
+color: inherit;
+}
+
+.product-link:hover .product-card {
+transform: scale(1.05);
+transition: 0.3s;
+}
